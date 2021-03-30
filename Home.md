@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Summary
 This is a guidance on how to analyse journalctl logs for OOM Killed containers due to memory resource limit 
  
