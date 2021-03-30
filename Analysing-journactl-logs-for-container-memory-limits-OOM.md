@@ -86,7 +86,7 @@ kubelet[4980]: I0330 20:55:59.707057    4980 topology_manager.go:219] [topologym
 The 1st lines indicate the process name ( stress) that triggered the OOM kill and also it's PID<br>
 Please note that this is the PID in the pid root namespace.
 ```
-kernel: **stress** invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=986                                                                      
+kernel: <b>stress</b> invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=986                                                                      
 kernel: CPU: 0 PID: **13052** Comm: stress Not tainted 5.4.0-1040-azure #42~18.04.1-Ubuntu
 ```
 Please note that this is the PID in the pid root namespace<br>
